@@ -2,7 +2,7 @@ To setup a NFC tag in the Domoticz app
 
 1) Use a NFC tool to write the next **URL** to the NFC tag:
 'http://www.domoticz.com/app'
-I used the NFC Tools app from the Play store to write the **URL** to the tag.
+I used the [NFC Tools app from the Play store](https://play.google.com/store/apps/details?id=com.wakdev.wdnfc&hl=nl) to write the **URL** to the tag.
 It only works if you write the url with the type URL (not text!!!)
 
 ![1](https://cloud.githubusercontent.com/assets/14561640/18578663/9683d010-7bf1-11e6-9e63-e09cc9621340.png)
